@@ -2,7 +2,7 @@
 
 **A tiny penguin that lives on your desk.** Tell it how your day went and it’ll make a face and say something kind. No Wi-Fi needed.
 
-![Pengu on its black-and-white screen](artwork/previews/v7_preview.png)
+![Pengu held in one hand, with a smiling penguin on its e-paper screen](artwork/previews/pengu-main.jpg)
 
 > **You:** Hey Pengu. I’m so tired.  
 > **Pengu:** LONG ONE. REST WITH ME?  
