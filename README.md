@@ -1,19 +1,13 @@
-# Pengu, the desk pet that listens
+# Pengu
 
-![Pengu on its screen](artwork/previews/v7_preview.png)
+**A tiny penguin that lives on your desk.** Tell it how your day went and it’ll make a face and say something kind. No Wi-Fi needed.
 
-## The problem, in one line
+![Pengu on its black-and-white screen](artwork/previews/v7_preview.png)
 
-**There is no low effort way to be heard for ten seconds without being managed, judged or ignored.**
-
-Texting a friend means waiting and feeling like a bother. A journal feels like homework.
-A phone assistant hands you a list of tasks. So the feeling stays unsaid, and small things pile up.
-
-## What Pengu is
-
-Pengu is a tiny penguin that lives on your desk. You talk to it out loud. It listens, makes a face,
-and says something kind. It never gives advice, never nags, never needs an app or a login.
-It runs on a small board with a microphone and a black and white screen, with no internet at all.
+> **You:** Hey Pengu. I’m so tired.  
+> **Pengu:** LONG ONE. REST WITH ME?  
+> **You:** Yes.  
+> **Pengu:** OKAY. RESTING TOGETHER.
 
 ## How you talk to it
 
